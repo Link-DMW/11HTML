@@ -207,6 +207,18 @@
     font-family:"Segoe UI",Arial,"Helvetica Neue",sans-serif;
     font-weight:800;font-size:20px;letter-spacing:-.8px;
   }
+
+  /* 亚马逊卡 · 停更状态：整张卡换成一块大 logo */
+  .card--paused{cursor:default}
+  .card--paused:hover{transform:none}
+  .amz-plate{flex:1 1 auto;display:grid;place-items:center;padding:26px 0 8px;min-height:206px}
+  .amz-plate svg{display:block;width:100%;max-width:428px;height:auto}
+  .amz-big-word{
+    font-family:"Segoe UI",Arial,"Helvetica Neue",sans-serif;
+    font-weight:800;font-size:96px;letter-spacing:-3px;
+  }
+  .amz-state{display:block;font-size:12px;font-weight:700;line-height:1.65;letter-spacing:.02em}
+  .amz-state b{font-weight:800}
   .card-id{min-width:0}
   .card-title{font-size:24px;font-weight:800;letter-spacing:-.01em;line-height:1.15}
   .card-sub{
@@ -609,7 +621,7 @@
       </div>
       <div class="cards">
         <article class="card card--ali" id="cardAli" aria-label="速卖通今日数据"></article>
-        <article class="card card--amz" id="cardAmz" aria-label="亚马逊近24h"></article>
+        <article class="card card--amz card--paused" id="cardAmz" aria-label="亚马逊 · 数据暂停更新"></article>
         <article class="card card--tk" id="cardTk" aria-label="TikTok 小店今日数据"></article>
         <article class="card card--ml" id="cardMl" aria-label="美客多今日数据"></article>
       </div>
@@ -655,8 +667,8 @@ window.SHOWCASE = {
   "westDay": "2026-12-06",
   "westNow": "12-06 17:12",
   "dayState": "速卖通今日进行中",
-  "generated": "2026-12-07 10:07:29",
-  "dbMtime": "2026-12-07 10:07:17",
+  "generated": "2026-12-07 10:16:20",
+  "dbMtime": "2026-12-07 10:16:15",
   "tzNote": "速卖通按美西 0 点归零；亚马逊取后台「近 24 小时」滚动口径（每 1~2 小时一条快照）；美客多按北京 0 点归零；TikTok 按 UTC 0 点归零（= 北京 08:00）",
   "caveat": "速卖通、亚马逊都有美元金额，但口径不同：速卖通是今日（美西日）累计，亚马逊是「近 24 小时」滚动值（最后采集 12-06 19:45 北京）。大金额合计只算速卖通，亚马逊金额单列、不并入合计；TikTok 小店与美客多当前只有件数/访问口径，不计入金额合计。",
   "source": "shop_data_readonly.db → shop_data.js",
@@ -5983,7 +5995,8 @@ window.SHOWCASE = {
   }
   $('#breakdown').innerHTML =
     bdCell(ali.name || '速卖通', COLOR.aliexpress, usd(ali.kpi && ali.kpi.pay), '今日支付 · 计入合计')
-    + bdCell(amz.name || '亚马逊', COLOR.amazon, usd(amz.kpi && amz.kpi.sales), '近24h · 口径不同，单列');
+    + bdCell(amz.name || '亚马逊', COLOR.amazon, usd(amz.kpi && amz.kpi.sales),
+        '近24h · 暂停更新（最后 ' + String((amz.kpi || {}).lastTs || '').slice(5, 16) + '）');
 
   /* ---------- 平台卡 ---------- */
   function metric(v, label) {
@@ -6024,6 +6037,40 @@ window.SHOWCASE = {
       tip.setAttribute('d', 'M' + (x1 + ux * L) + ' ' + (yEnd + uy * L)
         + ' L' + (x1 + px * HW) + ' ' + (yEnd + py * HW)
         + ' L' + (x1 - px * HW) + ' ' + (yEnd - py * HW) + ' Z');
+    }
+  }
+
+  // 停更时卡片中间那块大 logo：同一套画法，尺寸按大图重新调过
+  var AMZ_BIG =
+    '<svg class="amz-logo" viewBox="0 0 400 168" role="img" aria-label="Amazon">'
+      + '<text class="amz-big-word" x="200" y="98" text-anchor="middle" fill="#111111">amazon</text>'
+      + '<path class="amz-big-smile" fill="none" stroke="#111111" stroke-width="13" stroke-linecap="butt"/>'
+      + '<path class="amz-big-tip" fill="#111111"/>'
+    + '</svg>';
+  function drawAmzBig(svg) {
+    if (!svg) return;
+    var t = svg.querySelector('.amz-big-word');
+    if (!t) return;
+    var box, base = Number(t.getAttribute('y')) || 0;
+    try { box = t.getBBox(); } catch (e) { return; }
+    if (!box || !box.width) return;
+    // 笑弧跟着字形宽度走：换机器、换字体（Segoe UI / Arial 都行）都不会跑偏
+    var x0 = box.x + 8, x1 = box.x + box.width - 14;
+    var y0 = base + 14, w = x1 - x0;
+    var c1x = x0 + w * 0.30, c2x = x0 + w * 0.70, cy = y0 + 40;
+    var xEnd = x1, yEnd = y0 - 16;
+    var smile = svg.querySelector('.amz-big-smile');
+    if (smile) {
+      smile.setAttribute('d', 'M' + x0 + ' ' + y0 + ' C' + c1x + ' ' + cy + ',' + c2x + ' ' + cy + ',' + xEnd + ' ' + yEnd);
+    }
+    var dx = xEnd - c2x, dy = yEnd - cy, len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var ux = dx / len, uy = dy / len, px = -uy, py = ux;
+    var L = 27, HW = 13.5;
+    var tip = svg.querySelector('.amz-big-tip');
+    if (tip) {
+      tip.setAttribute('d', 'M' + (xEnd + ux * L) + ' ' + (yEnd + uy * L)
+        + ' L' + (xEnd + px * HW) + ' ' + (yEnd + py * HW)
+        + ' L' + (xEnd - px * HW) + ' ' + (yEnd - py * HW) + ' Z');
     }
   }
 
@@ -6083,57 +6130,25 @@ window.SHOWCASE = {
       + '</div>';
   })();
 
-  // 亚马逊（口径：后台「近 24 小时」滚动快照）
+  // 亚马逊 · 数据暂停更新：卡片只放一块大 logo，不再展示任何数字
+  //   （恢复采集后把这段换回数据卡，并把 CARDS 里的 cardAmz 加回来即可）
   (function () {
     var k = amz.kpi || {};
-    var series = amz.series || [];
-    var deltaHtml;
-    if (has(k.salesPct) && has(k.salesPrev)) {
-      var _flat = Math.abs(k.salesPct) < 0.05;
-      deltaHtml = (_flat
-        ? '<span class="delta">持平</span>'
-        : '<span class="delta">' + (k.salesPct < 0 ? '↓ ' : '↑ ') + pct(Math.abs(k.salesPct), 1) + '</span>')
-        + '<span class="delta-note">较上次快照 ' + usd(k.salesPrev)
-        + (k.prevTs ? '（' + esc(String(k.prevTs).slice(5, 16)) + '）' : '') + '</span>';
-    } else {
-      deltaHtml = '<span class="delta-note">' + n(k.points) + ' 条采集点 · 最后 '
-        + esc(String(k.lastTs || '').slice(5, 16) || '—') + '</span>';
-    }
+    var last = String(k.lastTs || amz.snapshot || '').slice(5, 16);
     $('#cardAmz').innerHTML =
       '<div class="card-top">'
         + '<span class="plogo plogo--amz">' + AMZ_MARK + '</span>'
-        + '<div class="card-id"><h3 class="card-title">' + esc(amz.name) + '</h3><p class="card-sub">' + esc(amz.sub) + '</p></div>'
-        + flag('金额口径 · ' + (amz.currency || '—'))
-        + tzFlag(amz.tzReset)
+        + '<div class="card-id"><h3 class="card-title">' + esc(amz.name || '亚马逊') + '</h3>'
+          + '<p class="card-sub">Amazon · 近24h 滚动</p></div>'
+        + flag('暂停更新')
       + '</div>'
-      + '<div class="card-main">'
-        + '<div class="card-lead">'
-          + '<p class="label">近24h销售额 · 滚动 24 小时</p>'
-          + '<div class="big">' + usd(k.sales) + '</div>'
-          + '<div class="delta-row">' + deltaHtml + '</div>'
-        + '</div>'
-        + '<div class="chart">'
-          + '<p class="chart-head">近24h采集曲线 · ' + n(k.points) + ' 个采集点</p>'
-          + spark(series.map(function (s) { return s.sales; }), {
-              stroke: '#111111', fill: 'rgba(17,17,17,.1)', h: 78,
-              label: '亚马逊近24h销售额采集曲线'
-            })
-          + '<div class="chart-meta"><span>' + esc(series.length ? series[0].t : '') + '</span>'
-            + '<span>' + esc(series.length ? series[series.length - 1].t : '') + '</span></div>'
-        + '</div>'
-      + '</div>'
-      + '<div class="metrics">'
-        + metric(n(k.units), '销量 / 件')
-        + metric(n(k.orders), '订单量')
-        + metric(usd(k.avgPrice), '商品均价')
-        + metric(n(k.cancelled), '取消订单')
-      + '</div>'
+      + '<div class="amz-plate">' + AMZ_BIG + '</div>'
       + '<div class="card-foot">'
-        + '<span>近24h滚动 · ' + n(k.points) + ' 条采集点</span>'
-        + '<span class="clock">● 最后采集 <b>' + esc(String(k.lastTs || '').slice(5, 16) || '—') + '</b>'
-          + '<span class="cz">北京时间</span></span>'
+        + '<span class="amz-state"><b>亚马逊数据暂停更新</b><br>'
+          + '最后采集 ' + esc(last || '—') + '（北京时间）</span>'
       + '</div>';
     drawAmzMark($('#cardAmz .amz-mark'));
+    drawAmzBig($('#cardAmz .amz-logo'));
   })();
 
   // TikTok 小店
@@ -6231,7 +6246,7 @@ window.SHOWCASE = {
       + '</div>';
   })();
 
-  $('#cardsNote').textContent = '大金额合计 ' + usd(totals.usd) + ' 只算速卖通（亚马逊近24h口径不同，单列不并入）；每块一个平台，颜色即身份';
+  $('#cardsNote').textContent = '大金额合计 ' + usd(totals.usd) + ' 只算速卖通（亚马逊已暂停更新、口径也不同，金额只在首屏单列）；每块一个平台，颜色即身份';
 
   /* ---------- 平台明细抽屉（点卡片展开） ---------- */
   (function () {
@@ -6481,7 +6496,8 @@ window.SHOWCASE = {
       }
     };
 
-    var CARDS = { cardAli: 'aliexpress', cardAmz: 'amazon', cardTk: 'tiktok', cardMl: 'ml' };
+    // 亚马逊卡已改成停更大 logo，不再点开明细（恢复更新后把 cardAmz: 'amazon' 加回来）
+    var CARDS = { cardAli: 'aliexpress', cardTk: 'tiktok', cardMl: 'ml' };
     var current = null;
 
     function headHtml(P) {
