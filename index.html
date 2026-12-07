@@ -200,6 +200,13 @@
   }
   .card--tk .plogo{background:var(--tk-cyan);color:#111}
   .card--ml .plogo{background:var(--ml-green);color:#111}
+  /* 亚马逊 · 真 logo：黑瓦片里放 amazon 字标 + 微笑箭头（配色跟其他卡一致） */
+  .plogo--amz{width:104px}
+  .plogo--amz .amz-mark{display:block;width:92px;height:28px;overflow:visible}
+  .amz-word{
+    font-family:"Segoe UI",Arial,"Helvetica Neue",sans-serif;
+    font-weight:800;font-size:20px;letter-spacing:-.8px;
+  }
   .card-id{min-width:0}
   .card-title{font-size:24px;font-weight:800;letter-spacing:-.01em;line-height:1.15}
   .card-sub{
@@ -430,6 +437,8 @@
     .card-sub{font-size:9.5px;letter-spacing:.08em}
     .flag{font-size:9px;padding:3px 6px;letter-spacing:.08em}
     .plogo{width:42px;height:32px;font-size:12.5px}
+    .plogo--amz{width:92px}
+    .plogo--amz .amz-mark{width:80px;height:25px}
     .card--ali .card-main{grid-template-columns:minmax(0,1fr)}
     .card--ml .card-main{grid-template-columns:minmax(0,1fr)}
     .big{font-size:44px}
@@ -640,35 +649,35 @@ window.SHOWCASE = {
   "brand": "跨境多平台",
   "title": "多平台经营数据",
   "campaign": "2026十一大促月",
-  "snapshot": "2026-12-07 08:37:10",
+  "snapshot": "2026-12-07 09:12:47",
   "snapshotDay": "2026-12-07",
-  "snapshotTime": "08:37",
+  "snapshotTime": "09:12",
   "westDay": "2026-12-06",
-  "westNow": "12-06 16:37",
+  "westNow": "12-06 17:12",
   "dayState": "速卖通今日进行中",
-  "generated": "2026-12-07 08:40:08",
-  "dbMtime": "2026-12-07 08:39:15",
+  "generated": "2026-12-07 10:07:29",
+  "dbMtime": "2026-12-07 10:07:17",
   "tzNote": "速卖通按美西 0 点归零；亚马逊取后台「近 24 小时」滚动口径（每 1~2 小时一条快照）；美客多按北京 0 点归零；TikTok 按 UTC 0 点归零（= 北京 08:00）",
   "caveat": "速卖通、亚马逊都有美元金额，但口径不同：速卖通是今日（美西日）累计，亚马逊是「近 24 小时」滚动值（最后采集 12-06 19:45 北京）。大金额合计只算速卖通，亚马逊金额单列、不并入合计；TikTok 小店与美客多当前只有件数/访问口径，不计入金额合计。",
   "source": "shop_data_readonly.db → shop_data.js",
   "staleNote": "",
   "lags": {
    "aliexpress": 0.0,
-   "tiktok": 39.5,
-   "ml": 1.0
+   "tiktok": 40.1,
+   "ml": 0.4
   },
   "staleList": [
    {
     "key": "tiktok",
     "name": "TikTok 小店",
     "ts": "2026-12-05 17:09:05",
-    "lagH": 39.5
+    "lagH": 40.1
    }
   ],
-  "freshness": "各平台快照时间不同：速卖通 08:37 / 亚马逊 近24h（最后 12-06 19:45） / TikTok 17:09 / 美客多 07:40（北京时间）"
+  "freshness": "各平台快照时间不同：速卖通 09:12 / 亚马逊 近24h（最后 12-06 19:45） / TikTok 17:09 / 美客多 08:46（北京时间）"
  },
  "totals": {
-  "usd": 7565.23,
+  "usd": 7699.68,
   "amazonAmount": 4119.68,
   "platformsWithAmount": 2,
   "platformsTotal": 4
@@ -678,9 +687,9 @@ window.SHOWCASE = {
    "platform": "速卖通",
    "key": "aliexpress",
    "metric": "今日支付",
-   "amount": 7565.23,
-   "amountText": "$7,565.23",
-   "orders": 194,
+   "amount": 7699.68,
+   "amountText": "$7,699.68",
+   "orders": 200,
    "units": 229,
    "note": "12 店有数"
   },
@@ -723,27 +732,27 @@ window.SHOWCASE = {
    "currency": "USD",
    "storesTotal": 19,
    "kpi": {
-    "pay": 7565.23,
-    "orders": 194,
+    "pay": 7699.68,
+    "orders": 200,
     "units": 229,
-    "aov": 39.0,
-    "popVisitors": 8156,
-    "cvr": 2.38,
-    "visitors": 5648,
-    "views": 11563,
+    "aov": 38.5,
+    "popVisitors": 8335,
+    "cvr": 2.4,
+    "visitors": 5745,
+    "views": 11709,
     "disputes": 6,
     "popDisputes": 2,
-    "balance": 20894.67,
-    "adSpend": 449.6,
-    "roi": 16.83,
+    "balance": 21089.77,
+    "adSpend": 275.43,
+    "roi": 27.96,
     "popActive": 12,
     "ftActive": 16,
     "payPrev": 6536.88,
-    "payPct": 15.7,
-    "paySamePrev": 4551.98,
-    "paySamePct": 66.2
+    "payPct": 17.8,
+    "paySamePrev": 4714.01,
+    "paySamePct": 63.3
    },
-   "snapshot": "2026-12-07 08:37:10",
+   "snapshot": "2026-12-07 09:12:47",
    "series": [
     {
      "d": "2026-11-23",
@@ -922,6 +931,11 @@ window.SHOWCASE = {
      "t": "12-07 08:00",
      "pay": 7565.23,
      "orders": 194
+    },
+    {
+     "t": "12-07 09:00",
+     "pay": 7699.68,
+     "orders": 200
     }
    ],
    "channels": {
@@ -983,28 +997,28 @@ window.SHOWCASE = {
     },
     {
      "name": "Sara",
-     "pay": 2285.78,
-     "orders": 59,
+     "pay": 2309.65,
+     "orders": 61,
      "units": 7,
-     "visitors": 2326,
-     "views": 305,
-     "ftVisitors": 158,
+     "visitors": 2406,
+     "views": 319,
+     "ftVisitors": 165,
      "cvr": 2.49,
-     "ad": 174.17,
-     "roi": 13.12,
-     "acos": 7.62,
-     "balance": 931.81,
+     "ad": 0.0,
+     "roi": 0.0,
+     "acos": 0.0,
+     "balance": 1097.25,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:01:06",
+     "ts": "2026-12-07 09:02:27",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "03",
       "peakPay": 507.09,
-      "peakShare": 22.2,
+      "peakShare": 22.0,
       "peakOrderHour": "01",
       "peakOrderCount": 8,
       "peakUnitHour": "20",
@@ -1023,35 +1037,35 @@ window.SHOWCASE = {
       "smallHourOrders": 8,
       "smallHourAov": 20.63
      },
-     "prevPay": 1551.59,
-     "prevUnits": 5.0,
-     "prevPopVisitors": 2010.0,
-     "prevFtVisitors": 126.0
+     "prevPay": 1569.96,
+     "prevUnits": 6.0,
+     "prevPopVisitors": 2094.0,
+     "prevFtVisitors": 135.0
     },
     {
      "name": "8Li",
-     "pay": 1159.94,
-     "orders": 36,
+     "pay": 1169.58,
+     "orders": 37,
      "units": 5,
-     "visitors": 1336,
-     "views": 338,
-     "ftVisitors": 228,
-     "cvr": 2.62,
+     "visitors": 1384,
+     "views": 356,
+     "ftVisitors": 241,
+     "cvr": 2.6,
      "ad": 50.5,
-     "roi": 22.97,
-     "acos": 4.35,
+     "roi": 23.16,
+     "acos": 4.32,
      "balance": 154.84,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:04:38",
+     "ts": "2026-12-07 09:06:05",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 15,
+      "hourCount": 16,
       "peakHour": "06",
       "peakPay": 915.6,
-      "peakShare": 65.6,
+      "peakShare": 65.2,
       "peakOrderHour": "06",
       "peakOrderCount": 30,
       "peakUnitHour": "06",
@@ -1070,35 +1084,35 @@ window.SHOWCASE = {
       "smallHourOrders": null,
       "smallHourAov": null
      },
-     "prevPay": 735.29,
-     "prevUnits": 14.0,
-     "prevPopVisitors": 1010.0,
-     "prevFtVisitors": 196.0
+     "prevPay": 864.33,
+     "prevUnits": 15.0,
+     "prevPopVisitors": 1033.0,
+     "prevFtVisitors": 211.0
     },
     {
      "name": "Catherine",
-     "pay": 711.04,
-     "orders": 25,
+     "pay": 811.98,
+     "orders": 28,
      "units": 7,
-     "visitors": 1115,
-     "views": 276,
-     "ftVisitors": 157,
-     "cvr": 2.06,
+     "visitors": 1156,
+     "views": 280,
+     "ftVisitors": 161,
+     "cvr": 2.16,
      "ad": 50.16,
-     "roi": 14.18,
-     "acos": 7.05,
+     "roi": 16.19,
+     "acos": 6.18,
      "balance": 281.28,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:06:51",
+     "ts": "2026-12-07 09:09:03",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "02",
       "peakPay": 172.89,
-      "peakShare": 24.3,
+      "peakShare": 21.3,
       "peakOrderHour": "02",
       "peakOrderCount": 5,
       "peakUnitHour": "17",
@@ -1117,10 +1131,10 @@ window.SHOWCASE = {
       "smallHourOrders": null,
       "smallHourAov": null
      },
-     "prevPay": 561.22,
+     "prevPay": 575.84,
      "prevUnits": 1.0,
-     "prevPopVisitors": 818.0,
-     "prevFtVisitors": 117.0
+     "prevPopVisitors": 844.0,
+     "prevFtVisitors": 123.0
     },
     {
      "name": "Petery",
@@ -1369,28 +1383,28 @@ window.SHOWCASE = {
     },
     {
      "name": "Sara",
-     "pay": 2285.78,
-     "orders": 59,
+     "pay": 2309.65,
+     "orders": 61,
      "units": 7,
-     "visitors": 2326,
-     "views": 305,
-     "ftVisitors": 158,
+     "visitors": 2406,
+     "views": 319,
+     "ftVisitors": 165,
      "cvr": 2.49,
-     "ad": 174.17,
-     "roi": 13.12,
-     "acos": 7.62,
-     "balance": 931.81,
+     "ad": 0.0,
+     "roi": 0.0,
+     "acos": 0.0,
+     "balance": 1097.25,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:01:06",
+     "ts": "2026-12-07 09:02:27",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "03",
       "peakPay": 507.09,
-      "peakShare": 22.2,
+      "peakShare": 22.0,
       "peakOrderHour": "01",
       "peakOrderCount": 8,
       "peakUnitHour": "20",
@@ -1409,35 +1423,35 @@ window.SHOWCASE = {
       "smallHourOrders": 8,
       "smallHourAov": 20.63
      },
-     "prevPay": 1551.59,
-     "prevUnits": 5.0,
-     "prevPopVisitors": 2010.0,
-     "prevFtVisitors": 126.0
+     "prevPay": 1569.96,
+     "prevUnits": 6.0,
+     "prevPopVisitors": 2094.0,
+     "prevFtVisitors": 135.0
     },
     {
      "name": "8Li",
-     "pay": 1159.94,
-     "orders": 36,
+     "pay": 1169.58,
+     "orders": 37,
      "units": 5,
-     "visitors": 1336,
-     "views": 338,
-     "ftVisitors": 228,
-     "cvr": 2.62,
+     "visitors": 1384,
+     "views": 356,
+     "ftVisitors": 241,
+     "cvr": 2.6,
      "ad": 50.5,
-     "roi": 22.97,
-     "acos": 4.35,
+     "roi": 23.16,
+     "acos": 4.32,
      "balance": 154.84,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:04:38",
+     "ts": "2026-12-07 09:06:05",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 15,
+      "hourCount": 16,
       "peakHour": "06",
       "peakPay": 915.6,
-      "peakShare": 65.6,
+      "peakShare": 65.2,
       "peakOrderHour": "06",
       "peakOrderCount": 30,
       "peakUnitHour": "06",
@@ -1456,35 +1470,35 @@ window.SHOWCASE = {
       "smallHourOrders": null,
       "smallHourAov": null
      },
-     "prevPay": 735.29,
-     "prevUnits": 14.0,
-     "prevPopVisitors": 1010.0,
-     "prevFtVisitors": 196.0
+     "prevPay": 864.33,
+     "prevUnits": 15.0,
+     "prevPopVisitors": 1033.0,
+     "prevFtVisitors": 211.0
     },
     {
      "name": "Catherine",
-     "pay": 711.04,
-     "orders": 25,
+     "pay": 811.98,
+     "orders": 28,
      "units": 7,
-     "visitors": 1115,
-     "views": 276,
-     "ftVisitors": 157,
-     "cvr": 2.06,
+     "visitors": 1156,
+     "views": 280,
+     "ftVisitors": 161,
+     "cvr": 2.16,
      "ad": 50.16,
-     "roi": 14.18,
-     "acos": 7.05,
+     "roi": 16.19,
+     "acos": 6.18,
      "balance": 281.28,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:06:51",
+     "ts": "2026-12-07 09:09:03",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "02",
       "peakPay": 172.89,
-      "peakShare": 24.3,
+      "peakShare": 21.3,
       "peakOrderHour": "02",
       "peakOrderCount": 5,
       "peakUnitHour": "17",
@@ -1503,10 +1517,10 @@ window.SHOWCASE = {
       "smallHourOrders": null,
       "smallHourAov": null
      },
-     "prevPay": 561.22,
+     "prevPay": 575.84,
      "prevUnits": 1.0,
-     "prevPopVisitors": 818.0,
-     "prevFtVisitors": 117.0
+     "prevPopVisitors": 844.0,
+     "prevFtVisitors": 123.0
     },
     {
      "name": "Petery",
@@ -1793,7 +1807,7 @@ window.SHOWCASE = {
      "pay": 0.0,
      "orders": 0,
      "units": 0,
-     "visitors": 169,
+     "visitors": 179,
      "views": 0,
      "ftVisitors": 0,
      "cvr": 0.0,
@@ -1803,12 +1817,12 @@ window.SHOWCASE = {
      "balance": 0.0,
      "disputes": 0,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:09:20",
+     "ts": "2026-12-07 09:12:47",
      "hasData": true,
      "hasPop": true,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "17",
       "peakPay": 0.0,
       "peakShare": 0,
@@ -1829,7 +1843,7 @@ window.SHOWCASE = {
      },
      "prevPay": 12.92,
      "prevUnits": 0.0,
-     "prevPopVisitors": 180.0,
+     "prevPopVisitors": 185.0,
      "prevFtVisitors": 0.0
     },
     {
@@ -1882,21 +1896,21 @@ window.SHOWCASE = {
      "orders": 0,
      "units": 39,
      "visitors": 0,
-     "views": 2102,
-     "ftVisitors": 1055,
+     "views": 2212,
+     "ftVisitors": 1128,
      "cvr": 0.0,
      "ad": 0.0,
      "roi": 0.0,
      "acos": 0.0,
-     "balance": 4745.87,
+     "balance": 4775.53,
      "disputes": 1,
      "popDisputes": 0,
-     "ts": "2026-12-07 08:03:03",
+     "ts": "2026-12-07 09:04:33",
      "hasData": true,
      "hasPop": false,
      "hasTuo": true,
      "flow": {
-      "hourCount": 16,
+      "hourCount": 17,
       "peakHour": "17",
       "peakPay": 0.0,
       "peakShare": 0,
@@ -1918,7 +1932,7 @@ window.SHOWCASE = {
      "prevPay": 0.0,
      "prevUnits": 19.0,
      "prevPopVisitors": 0.0,
-     "prevFtVisitors": 1033.0
+     "prevFtVisitors": 1092.0
     },
     {
      "name": "NexusPOP",
@@ -1961,7 +1975,7 @@ window.SHOWCASE = {
      },
      "prevPay": 0.0,
      "prevUnits": 0.0,
-     "prevPopVisitors": 18.0,
+     "prevPopVisitors": 20.0,
      "prevFtVisitors": 0.0
     },
     {
@@ -2092,9 +2106,9 @@ window.SHOWCASE = {
       "smallHourAov": null
      },
      "prevPay": 0.0,
-     "prevUnits": 28.0,
+     "prevUnits": 30.0,
      "prevPopVisitors": 0.0,
-     "prevFtVisitors": 1360.0
+     "prevFtVisitors": 1430.0
     },
     {
      "name": "sam",
@@ -5438,7 +5452,7 @@ window.SHOWCASE = {
      "ret": 0.0,
      "ts": "2026-12-05 17:09:05",
      "lastTs": "2026-12-05 17:09:05",
-     "ageH": 39.5,
+     "ageH": 40.1,
      "status": "stale",
      "hasData": false
     },
@@ -5455,7 +5469,7 @@ window.SHOWCASE = {
      "ret": 0.0,
      "ts": "2026-12-05 17:08:17",
      "lastTs": "2026-12-05 17:08:17",
-     "ageH": 39.5,
+     "ageH": 40.1,
      "status": "stale",
      "hasData": false
     },
@@ -5472,7 +5486,7 @@ window.SHOWCASE = {
      "ret": 0.0,
      "ts": "2026-12-05 17:08:40",
      "lastTs": "2026-12-05 17:08:40",
-     "ageH": 39.5,
+     "ageH": 40.1,
      "status": "stale",
      "hasData": false
     }
@@ -5487,7 +5501,7 @@ window.SHOWCASE = {
    "tzReset": "归零 · 北京 0 点",
    "resetNote": "每个数字都是该站点最近一次采集的原始值（和库里那一行一致）。各站点后台按当地 0 点归零：墨西哥≈北京 14:00、巴西/阿根廷/智利≈北京 11:00、哥伦比亚≈北京 13:00，所以各站不是同一天，合计只作规模参考。",
    "kpi": {
-    "visits": 31,
+    "visits": 35,
     "buyers": 0,
     "orders": 0,
     "sold": 0,
@@ -5495,9 +5509,9 @@ window.SHOWCASE = {
     "sitesActive": 4,
     "sitesTotal": 5,
     "visitsSamePrev": 19.0,
-    "visitsSamePct": 63.2
+    "visitsSamePct": 84.2
    },
-   "snapshot": "2026-12-07 07:40:08",
+   "snapshot": "2026-12-07 08:46:26",
    "series": [
     {
      "d": "2026-11-23",
@@ -5645,47 +5659,52 @@ window.SHOWCASE = {
      "t": "12-07 07:00",
      "visits": 31,
      "orders": 0
+    },
+    {
+     "t": "12-07 08:00",
+     "visits": 35,
+     "orders": 0
     }
    ],
    "sites": [
     {
      "name": "nexusclick-MLi-巴西",
-     "visits": 17,
-     "rawVisits": 17,
+     "visits": 19,
+     "rawVisits": 19,
      "buyers": 0,
      "orders": 0,
      "cvr": 0.0,
      "sold": 0,
      "price": 0.0,
-     "ts": "2026-12-07 07:39:44",
+     "ts": "2026-12-07 08:46:03",
      "localName": "巴西",
      "resetBj": "11:00",
      "hasData": true
     },
     {
      "name": "nexusclick-MLi-墨西哥",
-     "visits": 8,
-     "rawVisits": 8,
+     "visits": 9,
+     "rawVisits": 9,
      "buyers": 0,
      "orders": 0,
      "cvr": 0.0,
      "sold": 0,
      "price": 0.0,
-     "ts": "2026-12-07 07:39:36",
+     "ts": "2026-12-07 08:45:55",
      "localName": "墨西哥",
      "resetBj": "14:00",
      "hasData": true
     },
     {
      "name": "nexusclick-MLi-阿根廷",
-     "visits": 5,
-     "rawVisits": 5,
+     "visits": 6,
+     "rawVisits": 6,
      "buyers": 0,
      "orders": 0,
      "cvr": 0.0,
      "sold": 0,
      "price": 0.0,
-     "ts": "2026-12-07 07:39:52",
+     "ts": "2026-12-07 08:46:11",
      "localName": "阿根廷",
      "resetBj": "11:00",
      "hasData": true
@@ -5699,7 +5718,7 @@ window.SHOWCASE = {
      "cvr": 0.0,
      "sold": 0,
      "price": 0.0,
-     "ts": "2026-12-07 07:40:08",
+     "ts": "2026-12-07 08:46:26",
      "localName": "哥伦比亚",
      "resetBj": "13:00",
      "hasData": true
@@ -5713,7 +5732,7 @@ window.SHOWCASE = {
      "cvr": 0.0,
      "sold": 0,
      "price": 0.0,
-     "ts": "2026-12-07 07:40:00",
+     "ts": "2026-12-07 08:46:18",
      "localName": "智利",
      "resetBj": "11:00",
      "hasData": false
@@ -5973,6 +5992,41 @@ window.SHOWCASE = {
   function flag(text) { return '<span class="flag">' + esc(text) + '</span>'; }
   function tzFlag(text) { return text ? '<span class="flag flag--tz">' + esc(text) + '</span>' : ''; }
 
+  // 亚马逊 logo：内联 SVG（amazon 字标 + 微笑箭头），箭头按字形实际宽度现算，换字体/换屏幕都不跑偏
+  var AMZ_MARK =
+    '<svg class="amz-mark" viewBox="0 0 120 38" role="img" aria-label="Amazon">'
+      + '<text class="amz-word" x="60" y="21" text-anchor="middle" fill="currentColor">amazon</text>'
+      + '<path class="amz-smile" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>'
+      + '<path class="amz-tip" fill="currentColor"/>'
+    + '</svg>';
+  function drawAmzMark(svg) {
+    if (!svg) return;
+    var t = svg.querySelector('.amz-word');
+    if (!t) return;
+    var box;
+    try { box = t.getBBox(); } catch (e) { return; }
+    if (!box || !box.width) return;
+    var base = Number(t.getAttribute('y')) || 0;
+    // 笑弧从左起笔，到右端上扬；末端那个箭头顺着曲线切线方向摆
+    var x0 = box.x + 2, x1 = box.x + box.width - 1;
+    var y0 = base + 5, w = x1 - x0;
+    var c1x = x0 + w * 0.30, c2x = x0 + w * 0.72, cy = y0 + 8;
+    var yEnd = y0 - 3.5;
+    var smile = svg.querySelector('.amz-smile');
+    if (smile) {
+      smile.setAttribute('d', 'M' + x0 + ' ' + y0 + ' C' + c1x + ' ' + cy + ',' + c2x + ' ' + cy + ',' + x1 + ' ' + yEnd);
+    }
+    var dx = x1 - c2x, dy = yEnd - cy, len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var ux = dx / len, uy = dy / len, px = -uy, py = ux;
+    var L = 6, HW = 3.2;
+    var tip = svg.querySelector('.amz-tip');
+    if (tip) {
+      tip.setAttribute('d', 'M' + (x1 + ux * L) + ' ' + (yEnd + uy * L)
+        + ' L' + (x1 + px * HW) + ' ' + (yEnd + py * HW)
+        + ' L' + (x1 - px * HW) + ' ' + (yEnd - py * HW) + ' Z');
+    }
+  }
+
   // 速卖通
   (function () {
     var k = ali.kpi || {};
@@ -6047,7 +6101,7 @@ window.SHOWCASE = {
     }
     $('#cardAmz').innerHTML =
       '<div class="card-top">'
-        + '<span class="plogo">amz</span>'
+        + '<span class="plogo plogo--amz">' + AMZ_MARK + '</span>'
         + '<div class="card-id"><h3 class="card-title">' + esc(amz.name) + '</h3><p class="card-sub">' + esc(amz.sub) + '</p></div>'
         + flag('金额口径 · ' + (amz.currency || '—'))
         + tzFlag(amz.tzReset)
@@ -6079,6 +6133,7 @@ window.SHOWCASE = {
         + '<span class="clock">● 最后采集 <b>' + esc(String(k.lastTs || '').slice(5, 16) || '—') + '</b>'
           + '<span class="cz">北京时间</span></span>'
       + '</div>';
+    drawAmzMark($('#cardAmz .amz-mark'));
   })();
 
   // TikTok 小店
