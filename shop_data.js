@@ -1,19 +1,19 @@
 /* 由 build_shop_data.py 自动生成，请勿手改 */
 window.SHOP_DATA = {
-  "generated": "2026-12-11 15:47:07",
+  "generated": "2026-12-11 16:05:07",
   "db": "D:\\共享盘\\其他\\数据\\shop_data_readonly.db",
-  "dbMtime": "2026-12-11 15:46:15",
-  "latestSnapshot": "2026-12-11 15:43:22",
+  "dbMtime": "2026-12-11 16:04:16",
+  "latestSnapshot": "2026-12-11 16:01:04",
   "stores": [
     {
       "name": "yoyo",
-      "ts": "2026-12-11 15:43:22",
-      "tsWest": "2026-12-10 23:43:22",
-      "sales": 8.0,
-      "views": 501.0,
-      "visitors": 290.0,
+      "ts": "2026-12-11 16:01:04",
+      "tsWest": "2026-12-11 00:01:04",
+      "sales": 0.0,
+      "views": 0.0,
+      "visitors": 0.0,
       "disputes": 0.0,
-      "balance": 505.88,
+      "balance": 517.27,
       "popDisputes": 0.0,
       "popPay": 0.0,
       "popVisitors": 0.0,
@@ -23,7 +23,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:07",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:41:17",
@@ -14552,6 +14552,22 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-11 16:01:04",
+          "tsWest": "2026-12-11 00:01:04",
+          "sales": 0.0,
+          "views": 0.0,
+          "visitors": 0.0,
+          "disputes": 0.0,
+          "balance": 517.27,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
@@ -14573,7 +14589,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥131.65",
       "roi": 16.2,
       "acos": 6.17,
-      "version": "2026-12-11 15:47:07",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-11-01 02:38:15",
@@ -27907,7 +27923,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:07",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:36:36",
@@ -42617,7 +42633,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:34:40",
@@ -57439,7 +57455,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:32:50",
@@ -72389,7 +72405,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:30:46",
@@ -87419,7 +87435,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:28:21",
@@ -102561,7 +102577,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:26:27",
@@ -117767,7 +117783,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:24:23",
@@ -133085,7 +133101,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:22:30",
@@ -148499,7 +148515,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -163945,7 +163961,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -179487,7 +179503,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -195077,7 +195093,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -210811,7 +210827,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -226785,7 +226801,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -242871,7 +242887,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥83.94",
       "roi": 22.32,
       "acos": 4.48,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -259341,7 +259357,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-11 15:47:07",
+      "version": "2026-12-11 16:05:07",
       "history": [
         {
           "ts": "2026-10-28 12:39:45",
@@ -276019,7 +276035,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "¥121.58",
       "roi": 26.26,
       "acos": 3.81,
-      "version": "2026-12-11 15:47:06",
+      "version": "2026-12-11 16:05:06",
       "history": [
         {
           "ts": "2026-10-28 11:02:29",
@@ -347431,6 +347447,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-11 15:59:39",
+            "tsWest": "2026-12-10 23:59:39",
+            "visits": 7.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-巴西": [
@@ -356433,6 +356459,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-11 15:59:47",
+            "tsWest": "2026-12-10 23:59:47",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-阿根廷": [
@@ -365355,6 +365391,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-11 15:59:55",
+            "tsWest": "2026-12-10 23:59:55",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-智利": [
@@ -374227,6 +374273,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-11 16:00:02",
+            "tsWest": "2026-12-11 00:00:02",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-哥伦比亚": [
@@ -383003,6 +383059,16 @@ window.SHOP_DATA = {
           {
             "ts": "2026-12-11 15:06:07",
             "tsWest": "2026-12-10 23:06:07",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
+          },
+          {
+            "ts": "2026-12-11 16:00:10",
+            "tsWest": "2026-12-11 00:00:10",
             "visits": 0.0,
             "buyers": 0.0,
             "orders": 0.0,
