@@ -1,8 +1,8 @@
 /* 由 build_shop_data.py 自动生成，请勿手改 */
 window.SHOP_DATA = {
-  "generated": "2026-12-15 14:41:06",
+  "generated": "2026-12-15 14:41:50",
   "db": "D:\\共享盘\\其他\\数据\\shop_data_readonly.db",
-  "dbMtime": "2026-12-15 14:40:16",
+  "dbMtime": "2026-12-15 14:41:16",
   "latestSnapshot": "2026-12-15 14:37:52",
   "stores": [
     {
@@ -23,7 +23,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:41:17",
@@ -16013,7 +16013,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥138.43",
       "roi": 6.06,
       "acos": 16.49,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-11-01 02:38:15",
@@ -30755,7 +30755,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:36:36",
@@ -46873,7 +46873,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:34:40",
@@ -63119,7 +63119,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:32:50",
@@ -79493,7 +79493,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥1.16",
       "roi": 87.36,
       "acos": 1.14,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:30:46",
@@ -95947,7 +95947,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:28:21",
@@ -112529,7 +112529,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:26:27",
@@ -129175,7 +129175,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:24:23",
@@ -145933,7 +145933,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:22:30",
@@ -162787,7 +162787,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -179673,7 +179673,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -196655,7 +196655,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥10.37",
       "roi": 0.0,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -213701,7 +213701,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -230891,7 +230891,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -248337,7 +248337,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:49",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -265911,7 +265911,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥84.89",
       "roi": 30.64,
       "acos": 3.26,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:49",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -283885,7 +283885,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:50",
       "history": [
         {
           "ts": "2026-10-28 12:39:45",
@@ -302067,7 +302067,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "￥154.68",
       "roi": 18.42,
       "acos": 5.43,
-      "version": "2026-12-15 14:41:06",
+      "version": "2026-12-15 14:41:49",
       "history": [
         {
           "ts": "2026-10-28 11:02:29",
