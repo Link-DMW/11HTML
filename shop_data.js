@@ -1,19 +1,19 @@
 /* 由 build_shop_data.py 自动生成，请勿手改 */
 window.SHOP_DATA = {
-  "generated": "2026-12-19 04:40:06",
+  "generated": "2026-12-19 05:38:05",
   "db": "D:\\共享盘\\其他\\数据\\shop_data_readonly.db",
-  "dbMtime": "2026-12-19 04:39:16",
-  "latestSnapshot": "2026-12-19 04:36:42",
+  "dbMtime": "2026-12-19 05:37:15",
+  "latestSnapshot": "2026-12-19 05:35:10",
   "stores": [
     {
       "name": "yoyo",
-      "ts": "2026-12-19 04:36:42",
-      "tsWest": "2026-12-18 12:36:42",
-      "sales": 6.0,
-      "views": 230.0,
-      "visitors": 143.0,
+      "ts": "2026-12-19 05:35:10",
+      "tsWest": "2026-12-18 13:35:10",
+      "sales": 7.0,
+      "views": 259.0,
+      "visitors": 159.0,
       "disputes": 2.0,
-      "balance": 778.32,
+      "balance": 859.53,
       "popDisputes": 0.0,
       "popPay": 0.0,
       "popVisitors": 0.0,
@@ -23,7 +23,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:41:17",
@@ -17304,13 +17304,29 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:35:10",
+          "tsWest": "2026-12-18 13:35:10",
+          "sales": 7.0,
+          "views": 259.0,
+          "visitors": 159.0,
+          "disputes": 2.0,
+          "balance": 859.53,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "profile",
-      "ts": "2026-12-19 04:35:17",
-      "tsWest": "2026-12-18 12:35:17",
+      "ts": "2026-12-19 05:33:45",
+      "tsWest": "2026-12-18 13:33:45",
       "sales": 0.0,
       "views": 0.0,
       "visitors": 0.0,
@@ -17318,14 +17334,14 @@ window.SHOP_DATA = {
       "balance": 0.0,
       "popDisputes": 0.0,
       "popPay": 1164.37,
-      "popVisitors": 767.0,
+      "popVisitors": 844.0,
       "popOrders": 25.0,
-      "cvr": 3.13,
-      "adSpend": 57.91,
-      "adSpendRaw": "￥57.91",
-      "roi": 20.11,
-      "acos": 4.97,
-      "version": "2026-12-19 04:40:05",
+      "cvr": 2.84,
+      "adSpend": 74.07,
+      "adSpendRaw": "￥74.07",
+      "roi": 15.72,
+      "acos": 6.36,
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-11-01 02:38:15",
@@ -33342,28 +33358,44 @@ window.SHOP_DATA = {
           "cvr": 3.13,
           "adSpend": 57.91,
           "adSpendRaw": "￥57.91"
+        },
+        {
+          "ts": "2026-12-19 05:33:45",
+          "tsWest": "2026-12-18 13:33:45",
+          "sales": 0.0,
+          "views": 0.0,
+          "visitors": 0.0,
+          "disputes": 0.0,
+          "balance": 0.0,
+          "popDisputes": 0.0,
+          "popPay": 1164.37,
+          "popVisitors": 844.0,
+          "popOrders": 25.0,
+          "cvr": 2.84,
+          "adSpend": 74.07,
+          "adSpendRaw": "￥74.07"
         }
       ]
     },
     {
       "name": "Petery",
-      "ts": "2026-12-19 04:33:02",
-      "tsWest": "2026-12-18 12:33:02",
+      "ts": "2026-12-19 05:31:23",
+      "tsWest": "2026-12-18 13:31:23",
       "sales": 0.0,
-      "views": 7.0,
-      "visitors": 7.0,
+      "views": 8.0,
+      "visitors": 8.0,
       "disputes": 0.0,
       "balance": 355.03,
       "popDisputes": 0.0,
       "popPay": 60.69,
-      "popVisitors": 101.0,
+      "popVisitors": 103.0,
       "popOrders": 2.0,
-      "cvr": 1.98,
+      "cvr": 1.94,
       "adSpend": null,
       "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:36:36",
@@ -50772,28 +50804,44 @@ window.SHOP_DATA = {
           "cvr": 1.98,
           "adSpend": null,
           "adSpendRaw": "--"
+        },
+        {
+          "ts": "2026-12-19 05:31:23",
+          "tsWest": "2026-12-18 13:31:23",
+          "sales": 0.0,
+          "views": 8.0,
+          "visitors": 8.0,
+          "disputes": 0.0,
+          "balance": 355.03,
+          "popDisputes": 0.0,
+          "popPay": 60.69,
+          "popVisitors": 103.0,
+          "popOrders": 2.0,
+          "cvr": 1.94,
+          "adSpend": null,
+          "adSpendRaw": "--"
         }
       ]
     },
     {
       "name": "Elong",
-      "ts": "2026-12-19 04:31:02",
-      "tsWest": "2026-12-18 12:31:02",
+      "ts": "2026-12-19 05:29:25",
+      "tsWest": "2026-12-18 13:29:25",
       "sales": 5.0,
-      "views": 223.0,
-      "visitors": 115.0,
+      "views": 231.0,
+      "visitors": 120.0,
       "disputes": 0.0,
       "balance": 256.24,
       "popDisputes": 0.0,
       "popPay": 41.35,
-      "popVisitors": 69.0,
+      "popVisitors": 77.0,
       "popOrders": 2.0,
-      "cvr": 2.9,
+      "cvr": 2.6,
       "adSpend": 0.0,
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:34:40",
@@ -68330,18 +68378,34 @@ window.SHOP_DATA = {
           "cvr": 2.9,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:29:25",
+          "tsWest": "2026-12-18 13:29:25",
+          "sales": 5.0,
+          "views": 231.0,
+          "visitors": 120.0,
+          "disputes": 0.0,
+          "balance": 256.24,
+          "popDisputes": 0.0,
+          "popPay": 41.35,
+          "popVisitors": 77.0,
+          "popOrders": 2.0,
+          "cvr": 2.6,
+          "adSpend": 0.0,
+          "adSpendRaw": "￥0.00"
         }
       ]
     },
     {
       "name": "sam",
-      "ts": "2026-12-19 04:29:06",
-      "tsWest": "2026-12-18 12:29:06",
+      "ts": "2026-12-19 05:27:30",
+      "tsWest": "2026-12-18 13:27:30",
       "sales": 6.0,
-      "views": 465.0,
-      "visitors": 254.0,
+      "views": 483.0,
+      "visitors": 262.0,
       "disputes": 0.0,
-      "balance": 4671.86,
+      "balance": 5978.2,
       "popDisputes": 0.0,
       "popPay": 0.0,
       "popVisitors": 0.0,
@@ -68351,7 +68415,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:32:50",
@@ -86016,28 +86080,44 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:27:30",
+          "tsWest": "2026-12-18 13:27:30",
+          "sales": 6.0,
+          "views": 483.0,
+          "visitors": 262.0,
+          "disputes": 0.0,
+          "balance": 5978.2,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "Eric",
-      "ts": "2026-12-19 04:27:02",
-      "tsWest": "2026-12-18 12:27:02",
+      "ts": "2026-12-19 05:25:24",
+      "tsWest": "2026-12-18 13:25:24",
       "sales": 0.0,
-      "views": 65.0,
-      "visitors": 35.0,
+      "views": 68.0,
+      "visitors": 37.0,
       "disputes": 0.0,
       "balance": 718.05,
       "popDisputes": 0.0,
       "popPay": 15.39,
-      "popVisitors": 17.0,
+      "popVisitors": 18.0,
       "popOrders": 1.0,
-      "cvr": 5.88,
+      "cvr": 5.56,
       "adSpend": 0.0,
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:30:46",
@@ -103798,28 +103878,44 @@ window.SHOP_DATA = {
           "cvr": 5.88,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:25:24",
+          "tsWest": "2026-12-18 13:25:24",
+          "sales": 0.0,
+          "views": 68.0,
+          "visitors": 37.0,
+          "disputes": 0.0,
+          "balance": 718.05,
+          "popDisputes": 0.0,
+          "popPay": 15.39,
+          "popVisitors": 18.0,
+          "popOrders": 1.0,
+          "cvr": 5.56,
+          "adSpend": 0.0,
+          "adSpendRaw": "￥0.00"
         }
       ]
     },
     {
       "name": "Ella",
-      "ts": "2026-12-19 04:23:16",
-      "tsWest": "2026-12-18 12:23:16",
+      "ts": "2026-12-19 05:23:16",
+      "tsWest": "2026-12-18 13:23:16",
       "sales": 20.0,
-      "views": 313.0,
-      "visitors": 160.0,
+      "views": 353.0,
+      "visitors": 173.0,
       "disputes": 0.0,
       "balance": 1174.11,
       "popDisputes": 0.0,
       "popPay": 0.0,
-      "popVisitors": 142.0,
+      "popVisitors": 162.0,
       "popOrders": 0.0,
       "cvr": 0.0,
       "adSpend": 0.0,
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:28:21",
@@ -121708,28 +121804,44 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:23:16",
+          "tsWest": "2026-12-18 13:23:16",
+          "sales": 20.0,
+          "views": 353.0,
+          "visitors": 173.0,
+          "disputes": 0.0,
+          "balance": 1174.11,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 162.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": 0.0,
+          "adSpendRaw": "￥0.00"
         }
       ]
     },
     {
       "name": "Otmil",
-      "ts": "2026-12-19 04:21:25",
-      "tsWest": "2026-12-18 12:21:25",
+      "ts": "2026-12-19 05:21:26",
+      "tsWest": "2026-12-18 13:21:26",
       "sales": 9.0,
-      "views": 368.0,
-      "visitors": 167.0,
+      "views": 388.0,
+      "visitors": 181.0,
       "disputes": 1.0,
       "balance": 239.92,
       "popDisputes": 0.0,
       "popPay": 282.44,
-      "popVisitors": 219.0,
+      "popVisitors": 236.0,
       "popOrders": 4.0,
-      "cvr": 1.83,
+      "cvr": 1.69,
       "adSpend": 0.0,
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:26:27",
@@ -139698,16 +139810,32 @@ window.SHOP_DATA = {
           "cvr": 1.83,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:21:26",
+          "tsWest": "2026-12-18 13:21:26",
+          "sales": 9.0,
+          "views": 388.0,
+          "visitors": 181.0,
+          "disputes": 1.0,
+          "balance": 239.92,
+          "popDisputes": 0.0,
+          "popPay": 282.44,
+          "popVisitors": 236.0,
+          "popOrders": 4.0,
+          "cvr": 1.69,
+          "adSpend": 0.0,
+          "adSpendRaw": "￥0.00"
         }
       ]
     },
     {
       "name": "bana",
-      "ts": "2026-12-19 04:19:28",
-      "tsWest": "2026-12-18 12:19:28",
+      "ts": "2026-12-19 05:19:24",
+      "tsWest": "2026-12-18 13:19:24",
       "sales": 2.0,
-      "views": 112.0,
-      "visitors": 59.0,
+      "views": 116.0,
+      "visitors": 62.0,
       "disputes": 0.0,
       "balance": 0.0,
       "popDisputes": 0.0,
@@ -139719,7 +139847,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:24:23",
@@ -157800,16 +157928,32 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:19:24",
+          "tsWest": "2026-12-18 13:19:24",
+          "sales": 2.0,
+          "views": 116.0,
+          "visitors": 62.0,
+          "disputes": 0.0,
+          "balance": 0.0,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "Linda",
-      "ts": "2026-12-19 04:17:53",
-      "tsWest": "2026-12-18 12:17:53",
+      "ts": "2026-12-19 05:17:45",
+      "tsWest": "2026-12-18 13:17:45",
       "sales": 3.0,
-      "views": 284.0,
-      "visitors": 147.0,
+      "views": 304.0,
+      "visitors": 156.0,
       "disputes": 2.0,
       "balance": 0.0,
       "popDisputes": 0.0,
@@ -157821,7 +157965,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:22:30",
@@ -176014,18 +176158,34 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:17:45",
+          "tsWest": "2026-12-18 13:17:45",
+          "sales": 3.0,
+          "views": 304.0,
+          "visitors": 156.0,
+          "disputes": 2.0,
+          "balance": 0.0,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "nancytuo",
-      "ts": "2026-12-19 04:15:54",
-      "tsWest": "2026-12-18 12:15:54",
+      "ts": "2026-12-19 05:15:47",
+      "tsWest": "2026-12-18 13:15:47",
       "sales": 7.0,
-      "views": 604.0,
-      "visitors": 259.0,
+      "views": 803.0,
+      "visitors": 289.0,
       "disputes": 0.0,
-      "balance": 1429.36,
+      "balance": 1559.36,
       "popDisputes": 0.0,
       "popPay": 0.0,
       "popVisitors": 0.0,
@@ -176035,7 +176195,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -194260,16 +194420,32 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:15:47",
+          "tsWest": "2026-12-18 13:15:47",
+          "sales": 7.0,
+          "views": 803.0,
+          "visitors": 289.0,
+          "disputes": 0.0,
+          "balance": 1559.36,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "David",
-      "ts": "2026-12-19 04:13:27",
-      "tsWest": "2026-12-18 12:13:27",
+      "ts": "2026-12-19 05:13:29",
+      "tsWest": "2026-12-18 13:13:29",
       "sales": 5.0,
-      "views": 368.0,
-      "visitors": 197.0,
+      "views": 397.0,
+      "visitors": 212.0,
       "disputes": 0.0,
       "balance": 1574.72,
       "popDisputes": 0.0,
@@ -194281,7 +194457,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -212618,13 +212794,29 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "--"
+        },
+        {
+          "ts": "2026-12-19 05:13:29",
+          "tsWest": "2026-12-18 13:13:29",
+          "sales": 5.0,
+          "views": 397.0,
+          "visitors": 212.0,
+          "disputes": 0.0,
+          "balance": 1574.72,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "--"
         }
       ]
     },
     {
       "name": "NexusPOP",
-      "ts": "2026-12-19 04:11:55",
-      "tsWest": "2026-12-18 12:11:55",
+      "ts": "2026-12-19 05:11:59",
+      "tsWest": "2026-12-18 13:11:59",
       "sales": 0.0,
       "views": 0.0,
       "visitors": 0.0,
@@ -212635,11 +212827,11 @@ window.SHOP_DATA = {
       "popVisitors": 8.0,
       "popOrders": 0.0,
       "cvr": 0.0,
-      "adSpend": 0.0,
-      "adSpendRaw": "￥0.00",
+      "adSpend": null,
+      "adSpendRaw": "--",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -231040,18 +231232,34 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:11:59",
+          "tsWest": "2026-12-18 13:11:59",
+          "sales": 0.0,
+          "views": 0.0,
+          "visitors": 0.0,
+          "disputes": 0.0,
+          "balance": 0.0,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 8.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "--"
         }
       ]
     },
     {
       "name": "nexusclick",
-      "ts": "2026-12-19 04:09:54",
-      "tsWest": "2026-12-18 12:09:54",
-      "sales": 20.0,
-      "views": 1594.0,
-      "visitors": 808.0,
+      "ts": "2026-12-19 05:09:59",
+      "tsWest": "2026-12-18 13:09:59",
+      "sales": 22.0,
+      "views": 1706.0,
+      "visitors": 882.0,
       "disputes": 0.0,
-      "balance": 3833.88,
+      "balance": 3846.73,
       "popDisputes": 0.0,
       "popPay": 0.0,
       "popVisitors": 0.0,
@@ -231061,7 +231269,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -249590,13 +249798,29 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:09:59",
+          "tsWest": "2026-12-18 13:09:59",
+          "sales": 22.0,
+          "views": 1706.0,
+          "visitors": 882.0,
+          "disputes": 0.0,
+          "balance": 3846.73,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "Imice",
-      "ts": "2026-12-19 04:08:29",
-      "tsWest": "2026-12-18 12:08:29",
+      "ts": "2026-12-19 05:08:35",
+      "tsWest": "2026-12-18 13:08:35",
       "sales": 0.0,
       "views": 0.0,
       "visitors": 0.0,
@@ -249604,14 +249828,14 @@ window.SHOP_DATA = {
       "balance": 0.0,
       "popDisputes": 0.0,
       "popPay": 0.0,
-      "popVisitors": 76.0,
+      "popVisitors": 85.0,
       "popOrders": 0.0,
       "cvr": 0.0,
       "adSpend": 0.0,
       "adSpendRaw": "￥0.00",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:57:29",
@@ -268396,28 +268620,44 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": 0.0,
           "adSpendRaw": "￥0.00"
+        },
+        {
+          "ts": "2026-12-19 05:08:35",
+          "tsWest": "2026-12-18 13:08:35",
+          "sales": 0.0,
+          "views": 0.0,
+          "visitors": 0.0,
+          "disputes": 0.0,
+          "balance": 0.0,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 85.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": 0.0,
+          "adSpendRaw": "￥0.00"
         }
       ]
     },
     {
       "name": "Catherine",
-      "ts": "2026-12-19 04:06:28",
-      "tsWest": "2026-12-18 12:06:28",
+      "ts": "2026-12-19 05:06:30",
+      "tsWest": "2026-12-18 13:06:30",
       "sales": 1.0,
-      "views": 90.0,
-      "visitors": 55.0,
+      "views": 91.0,
+      "visitors": 56.0,
       "disputes": 0.0,
       "balance": 46.58,
       "popDisputes": 1.0,
       "popPay": 364.96,
-      "popVisitors": 426.0,
+      "popVisitors": 454.0,
       "popOrders": 10.0,
-      "cvr": 2.35,
-      "adSpend": null,
-      "adSpendRaw": "--",
-      "roi": null,
-      "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "cvr": 2.2,
+      "adSpend": 29.57,
+      "adSpendRaw": "￥29.57",
+      "roi": 12.34,
+      "acos": 8.1,
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -287330,28 +287570,44 @@ window.SHOP_DATA = {
           "cvr": 2.35,
           "adSpend": null,
           "adSpendRaw": "--"
+        },
+        {
+          "ts": "2026-12-19 05:06:30",
+          "tsWest": "2026-12-18 13:06:30",
+          "sales": 1.0,
+          "views": 91.0,
+          "visitors": 56.0,
+          "disputes": 0.0,
+          "balance": 46.58,
+          "popDisputes": 1.0,
+          "popPay": 364.96,
+          "popVisitors": 454.0,
+          "popOrders": 10.0,
+          "cvr": 2.2,
+          "adSpend": 29.57,
+          "adSpendRaw": "￥29.57"
         }
       ]
     },
     {
       "name": "8Li",
-      "ts": "2026-12-19 04:04:19",
-      "tsWest": "2026-12-18 12:04:19",
+      "ts": "2026-12-19 05:04:21",
+      "tsWest": "2026-12-18 13:04:21",
       "sales": 9.0,
-      "views": 94.0,
-      "visitors": 75.0,
+      "views": 102.0,
+      "visitors": 80.0,
       "disputes": 0.0,
       "balance": 505.35,
       "popDisputes": 0.0,
-      "popPay": 996.42,
-      "popVisitors": 681.0,
-      "popOrders": 27.0,
-      "cvr": 3.82,
-      "adSpend": 42.81,
-      "adSpendRaw": "￥42.81",
-      "roi": 23.28,
-      "acos": 4.3,
-      "version": "2026-12-19 04:40:05",
+      "popPay": 1015.33,
+      "popVisitors": 745.0,
+      "popOrders": 28.0,
+      "cvr": 3.62,
+      "adSpend": 49.04,
+      "adSpendRaw": "￥49.04",
+      "roi": 20.7,
+      "acos": 4.83,
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:09:21",
@@ -306696,16 +306952,32 @@ window.SHOP_DATA = {
           "cvr": 3.82,
           "adSpend": 42.81,
           "adSpendRaw": "￥42.81"
+        },
+        {
+          "ts": "2026-12-19 05:04:21",
+          "tsWest": "2026-12-18 13:04:21",
+          "sales": 9.0,
+          "views": 102.0,
+          "visitors": 80.0,
+          "disputes": 0.0,
+          "balance": 505.35,
+          "popDisputes": 0.0,
+          "popPay": 1015.33,
+          "popVisitors": 745.0,
+          "popOrders": 28.0,
+          "cvr": 3.62,
+          "adSpend": 49.04,
+          "adSpendRaw": "￥49.04"
         }
       ]
     },
     {
       "name": "NKtuo",
-      "ts": "2026-12-19 04:02:45",
-      "tsWest": "2026-12-18 12:02:45",
-      "sales": 10.0,
-      "views": 667.0,
-      "visitors": 402.0,
+      "ts": "2026-12-19 05:02:47",
+      "tsWest": "2026-12-18 13:02:47",
+      "sales": 11.0,
+      "views": 712.0,
+      "visitors": 429.0,
       "disputes": 2.0,
       "balance": 1838.45,
       "popDisputes": 0.0,
@@ -306717,7 +306989,7 @@ window.SHOP_DATA = {
       "adSpendRaw": "未采集到",
       "roi": null,
       "acos": null,
-      "version": "2026-12-19 04:40:05",
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 12:39:45",
@@ -326286,28 +326558,44 @@ window.SHOP_DATA = {
           "cvr": 0.0,
           "adSpend": null,
           "adSpendRaw": "未采集到"
+        },
+        {
+          "ts": "2026-12-19 05:02:47",
+          "tsWest": "2026-12-18 13:02:47",
+          "sales": 11.0,
+          "views": 712.0,
+          "visitors": 429.0,
+          "disputes": 2.0,
+          "balance": 1838.45,
+          "popDisputes": 0.0,
+          "popPay": 0.0,
+          "popVisitors": 0.0,
+          "popOrders": 0.0,
+          "cvr": 0.0,
+          "adSpend": null,
+          "adSpendRaw": "未采集到"
         }
       ]
     },
     {
       "name": "Sara",
-      "ts": "2026-12-19 04:01:02",
-      "tsWest": "2026-12-18 12:01:02",
+      "ts": "2026-12-19 05:01:02",
+      "tsWest": "2026-12-18 13:01:02",
       "sales": 4.0,
-      "views": 133.0,
-      "visitors": 85.0,
+      "views": 141.0,
+      "visitors": 88.0,
       "disputes": 3.0,
       "balance": 0.0,
       "popDisputes": 3.0,
-      "popPay": 1360.6,
-      "popVisitors": 1178.0,
-      "popOrders": 35.0,
-      "cvr": 2.97,
-      "adSpend": 97.36,
-      "adSpendRaw": "￥97.36",
-      "roi": 13.97,
-      "acos": 7.16,
-      "version": "2026-12-19 04:40:05",
+      "popPay": 1545.62,
+      "popVisitors": 1277.0,
+      "popOrders": 37.0,
+      "cvr": 2.9,
+      "adSpend": 110.8,
+      "adSpendRaw": "￥110.80",
+      "roi": 13.95,
+      "acos": 7.17,
+      "version": "2026-12-19 05:38:05",
       "history": [
         {
           "ts": "2026-10-28 11:02:29",
@@ -346084,6 +346372,22 @@ window.SHOP_DATA = {
           "cvr": 2.97,
           "adSpend": 97.36,
           "adSpendRaw": "￥97.36"
+        },
+        {
+          "ts": "2026-12-19 05:01:02",
+          "tsWest": "2026-12-18 13:01:02",
+          "sales": 4.0,
+          "views": 141.0,
+          "visitors": 88.0,
+          "disputes": 3.0,
+          "balance": 0.0,
+          "popDisputes": 3.0,
+          "popPay": 1545.62,
+          "popVisitors": 1277.0,
+          "popOrders": 37.0,
+          "cvr": 2.9,
+          "adSpend": 110.8,
+          "adSpendRaw": "￥110.80"
         }
       ]
     }
@@ -356853,6 +357157,15 @@ window.SHOP_DATA = {
             "orders": 156.0,
             "avgPrice": 29.72,
             "cancelled": 4.0
+          },
+          {
+            "ts": "2026-12-19 05:36:22",
+            "tsWest": "2026-12-18 13:36:22",
+            "units": 166.0,
+            "sales": 4846.26,
+            "orders": 152.0,
+            "avgPrice": 29.19,
+            "cancelled": 5.0
           }
         ]
       }
@@ -403598,6 +403911,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-19 04:45:03",
+            "tsWest": "2026-12-18 12:45:03",
+            "visits": 5.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-巴西": [
@@ -414730,6 +415053,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-19 04:45:11",
+            "tsWest": "2026-12-18 12:45:11",
+            "visits": 12.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-阿根廷": [
@@ -425762,6 +426095,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-19 04:45:18",
+            "tsWest": "2026-12-18 12:45:18",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-智利": [
@@ -436744,6 +437087,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-19 04:45:26",
+            "tsWest": "2026-12-18 12:45:26",
+            "visits": 0.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ],
         "nexusclick-MLi-哥伦比亚": [
@@ -447626,6 +447979,16 @@ window.SHOP_DATA = {
             "cvr": 0.0,
             "sold": 0.0,
             "price": 0.0
+          },
+          {
+            "ts": "2026-12-19 04:45:34",
+            "tsWest": "2026-12-18 12:45:34",
+            "visits": 2.0,
+            "buyers": 0.0,
+            "orders": 0.0,
+            "cvr": 0.0,
+            "sold": 0.0,
+            "price": 0.0
           }
         ]
       }
@@ -447652,10 +448015,10 @@ window.SHOP_DATA = {
     "known": 9,
     "total": 19,
     "missing": [
-      "Catherine",
       "David",
       "Linda",
       "NKtuo",
+      "NexusPOP",
       "Petery",
       "bana",
       "nancytuo",
@@ -447665,6 +448028,7 @@ window.SHOP_DATA = {
     ],
     "spending": [
       "8Li",
+      "Catherine",
       "Sara",
       "profile"
     ]
